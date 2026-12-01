@@ -9,19 +9,19 @@ importers:
   .:
     dependencies:
       '@salesforce/cli':
-        specifier: 2.161.5
-        version: 2.161.5
+        specifier: 2.161.8
+        version: 2.161.8
 
 packages:
 
-  '@salesforce/cli@2.161.5':
-    resolution: {integrity: sha512-EvvBLZG2o0SwFywQ4PDLOekwAdYt1Ks2Uiq++Oh3lpOUtfxsS2gFqQU96ffMrMmkiOo614eL6lhIAUybOmkAzQ==}
+  '@salesforce/cli@2.161.8':
+    resolution: {integrity: sha512-nh85DPSPTmJxwjZNhXg9jz1RL4o4ehCqqnpq9pcY0mAnkIhXNEMVp6Oew3coMfPXjhBeq5AS9MbjQiCay6Pyzw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
 snapshots:
 
-  '@salesforce/cli@2.161.5':
+  '@salesforce/cli@2.161.8':
     bundledDependencies:
       - '@inquirer/select'
       - '@oclif/core'
