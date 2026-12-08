@@ -9,19 +9,46 @@ importers:
   .:
     dependencies:
       '@salesforce/cli':
-        specifier: 2.161.11
-        version: 2.161.11
+        specifier: 2.162.2
+        version: 2.162.2(@opentelemetry/api@1.9.1)
 
 packages:
 
-  '@salesforce/cli@2.161.11':
-    resolution: {integrity: sha512-eUF9krCp2SsLvgi8D/kp5gnpgXKFTH/EqVRQGOtSs+j4dR9xp0Gx7+h1gBc951mBCRu54qMP4fSClc5dxQwB5g==}
+  '@opentelemetry/api@1.9.1':
+    resolution: {integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==}
+    engines: {node: '>=8.0.0'}
+
+  '@opentelemetry/core@1.30.1':
+    resolution: {integrity: sha512-OOCM2C/QIURhJMuKaekP3TRBxBKxG/TWWA0TL2J6nXUtDnuCtccy49LUJF8xPFXMX+0LMcxFpCo8M9cGY1W6rQ==}
+    engines: {node: '>=14'}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.0.0 <1.10.0'
+
+  '@opentelemetry/semantic-conventions@1.28.0':
+    resolution: {integrity: sha512-lp4qAiMTD4sNWW4DbKLBkfiMZ4jbAboJIGOQr5DvciMRI494OapieI9qiODpOt0XBr1LjIDy1xAGAnVs5supTA==}
+    engines: {node: '>=14'}
+
+  '@salesforce/cli@2.162.2':
+    resolution: {integrity: sha512-hrXuN8ywSTcduDBZrvYl6+bkSM5IthzVRyyi3P+RWDEWiEi/Bi1CLivMEA9Bh0p5e0sodDCxqUhFNyOiRuD/CQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
 snapshots:
 
-  '@salesforce/cli@2.161.11':
+  '@opentelemetry/api@1.9.1': {}
+
+  '@opentelemetry/core@1.30.1(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/semantic-conventions': 1.28.0
+
+  '@opentelemetry/semantic-conventions@1.28.0': {}
+
+  '@salesforce/cli@2.162.2(@opentelemetry/api@1.9.1)':
+    dependencies:
+      '@opentelemetry/core': 1.30.1(@opentelemetry/api@1.9.1)
+    transitivePeerDependencies:
+      - '@opentelemetry/api'
     bundledDependencies:
       - '@inquirer/select'
       - '@oclif/core'
