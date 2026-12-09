@@ -34,6 +34,7 @@ updates:
         patterns:
           - "@salesforce/*"
           - "@oclif/*"
+          - "@oclif"
       npm-production-minor-patch:
         dependency-type: "production"
         patterns:
