@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@salesforce/cli':
-        specifier: 2.162.3
-        version: 2.162.3(@opentelemetry/api@1.9.1)
+        specifier: 2.162.5
+        version: 2.162.5(@opentelemetry/api@1.9.1)
 
 packages:
 
@@ -28,8 +28,8 @@ packages:
     resolution: {integrity: sha512-lp4qAiMTD4sNWW4DbKLBkfiMZ4jbAboJIGOQr5DvciMRI494OapieI9qiODpOt0XBr1LjIDy1xAGAnVs5supTA==}
     engines: {node: '>=14'}
 
-  '@salesforce/cli@2.162.3':
-    resolution: {integrity: sha512-nkjcvWZ/fGiYyehaq+LOPPpDzCTB/O3vI4XDmE8OJuuqeAdbrr6Iz2/WAJ3HxGzHgLMyRXTLAtFS+oG8u+FYqg==}
+  '@salesforce/cli@2.162.5':
+    resolution: {integrity: sha512-2i3QZ1zpZECFDzKHp8ZXTAbo1UqPvnqQd7Nd/qFtepqyrC4IMkFBojtPQPdBM3O0zMw7HM75OLd1pU8jLdZLrQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -44,7 +44,7 @@ snapshots:
 
   '@opentelemetry/semantic-conventions@1.28.0': {}
 
-  '@salesforce/cli@2.162.3(@opentelemetry/api@1.9.1)':
+  '@salesforce/cli@2.162.5(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/core': 1.30.1(@opentelemetry/api@1.9.1)
     transitivePeerDependencies:
